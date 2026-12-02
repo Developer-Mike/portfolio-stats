@@ -1967,10 +1967,13 @@
     },
     "2026-11-30": {
       "play-store-app": 105
+    },
+    "2026-12-02": {
+      "play-store-app": 106
     }
   },
   "per-service-total": {
-    "play-store-app": 105
+    "play-store-app": 106
   },
-  "total": 105
+  "total": 106
 }
