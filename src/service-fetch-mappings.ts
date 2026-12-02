@@ -12,7 +12,9 @@ async function fetchGithubReleaseData(id: string): Promise<number> {
   const [owner, repo, assetPattern] = id.split("/")
   const assetRegex = new RegExp(assetPattern)
 
-  const response = await fetch(`https://api.github.com/repos/${owner}/${repo}/releases`)
+  const response = await fetch(`https://api.github.com/repos/${owner}/${repo}/releases`, {
+    headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+  })
   const json = await response.json()
 
   let totalDownloads = 0
