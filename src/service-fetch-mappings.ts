@@ -41,7 +41,9 @@ async function fetchPlayStoreAppData(id: string): Promise<number> {
 }
 
 async function fetchObsidianPluginData(id: string): Promise<number> {
-  const response = await fetch(`https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugin-stats.json`)
+  const response = await fetch(`https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugin-stats.json`, {
+    headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }
+  })
   const json = await response.json()
 
   const plugin = json[id]

@@ -1,4 +1,4 @@
-import generateGraphs from "./graphs"
+import generateGraphs from "./generate-graphs"
 import updateStats from "./update-stats"
 
 await updateStats()

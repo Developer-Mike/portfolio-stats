@@ -26,6 +26,8 @@ jobs:
 
       - name: Fetch stats and generate graphs
         run: npm run stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v5
