@@ -44,8 +44,10 @@ async function fetchObsidianPluginData(id: string): Promise<number> {
   const response = await fetch(`https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugin-stats.json`)
   const json = await response.json()
 
-  const downloads = json[id].downloads
-  return downloads
+  const plugin = json[id]
+  if (!plugin) throw new Error(`Obsidian plugin "${id}" not found in community-plugin-stats.json (it may have been removed from the community plugin list)`)
+
+  return plugin.downloads
 }
 
 async function fetchModrinthModData(id: string): Promise<number> {

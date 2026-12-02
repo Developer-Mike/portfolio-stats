@@ -11,7 +11,7 @@ async function getDownloadsToday(): Promise<{ [projectId: string]: { [service: s
     }
   } = {}
 
-  const fetchPromises: Promise<number>[] = []
+  const fetchPromises: Promise<void>[] = []
   for (const projectId in projects) {
     const project = projects[projectId]
     downloadsToday[projectId] = {}
@@ -24,11 +24,13 @@ async function getDownloadsToday(): Promise<{ [projectId: string]: { [service: s
       }
 
       const fetchPromise = fetchFunction(source.fetchId)
+        .then(downloads => {
+          downloadsToday[projectId][source.service] = downloads
+        })
+        .catch(error => {
+          console.error(`Failed to fetch ${source.service} stats for project ${projectId} (${source.fetchId}):`, error)
+        })
       fetchPromises.push(fetchPromise)
-
-      fetchPromise.then(downloads => {
-        downloadsToday[projectId][source.service] = downloads
-      })
     }
   }
   await Promise.all(fetchPromises)
@@ -53,6 +55,18 @@ export default async function updateStats() {
         totalStatsJson[projectId] = previousTotalStats[projectId]
 
       continue
+    }
+
+    // A source can fail while others succeed; keep its previous total rather
+    // than dropping it from the sum.
+    for (const source of projects[projectId].sources) {
+      if (projectDownloads[source.service] !== undefined) continue
+
+      const previousDownloads = previousTotalStats[projectId]?.["per-service-total"]?.[source.service]
+      if (previousDownloads === undefined) continue
+
+      console.warn(`Using previous ${source.service} total for project: ${projectId}`)
+      projectDownloads[source.service] = previousDownloads
     }
 
     totalStatsJson[projectId] = {
