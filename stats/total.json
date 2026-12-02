@@ -7,40 +7,40 @@
   },
   "mc-anticheat": {
     "per-service-total": {
-      "modrinth-mod": 7373
+      "modrinth-mod": 7378
     },
-    "total": 7373
+    "total": 7378
   },
   "mc-autototem": {
     "per-service-total": {
-      "curseforge-mod": 159562,
-      "modrinth-mod": 814810
+      "curseforge-mod": 160411,
+      "modrinth-mod": 816650
     },
-    "total": 974372
+    "total": 977061
   },
   "mc-clear-enchanting": {
     "per-service-total": {
-      "modrinth-mod": 8149
+      "modrinth-mod": 8153
     },
-    "total": 8149
+    "total": 8153
   },
   "mc-torch": {
     "per-service-total": {
-      "modrinth-mod": 11583
+      "modrinth-mod": 11592
     },
-    "total": 11583
+    "total": 11592
   },
   "obsidian-advanced-canvas": {
     "per-service-total": {
-      "obsidian-plugin": 1036103
+      "obsidian-plugin": 1039254
     },
-    "total": 1036103
+    "total": 1039254
   },
   "obsidian-calctex": {
     "per-service-total": {
-      "obsidian-plugin": 10899
+      "obsidian-plugin": 10921
     },
-    "total": 10899
+    "total": 10921
   },
   "obsidian-docxer": {
     "per-service-total": {
@@ -56,8 +56,8 @@
   },
   "what": {
     "per-service-total": {
-      "play-store-app": 105
+      "play-store-app": 106
     },
-    "total": 105
+    "total": 106
   }
 }
