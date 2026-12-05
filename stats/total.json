@@ -7,40 +7,40 @@
   },
   "mc-anticheat": {
     "per-service-total": {
-      "modrinth-mod": 7379
+      "modrinth-mod": 7382
     },
-    "total": 7379
+    "total": 7382
   },
   "mc-autototem": {
     "per-service-total": {
-      "curseforge-mod": 160784,
-      "modrinth-mod": 817403
+      "curseforge-mod": 161232,
+      "modrinth-mod": 818364
     },
-    "total": 978187
+    "total": 979596
   },
   "mc-clear-enchanting": {
     "per-service-total": {
-      "modrinth-mod": 8153
+      "modrinth-mod": 8156
     },
-    "total": 8153
+    "total": 8156
   },
   "mc-torch": {
     "per-service-total": {
-      "modrinth-mod": 11595
+      "modrinth-mod": 11603
     },
-    "total": 11595
+    "total": 11603
   },
   "obsidian-advanced-canvas": {
     "per-service-total": {
-      "obsidian-plugin": 1042390
+      "obsidian-plugin": 1044186
     },
-    "total": 1042390
+    "total": 1044186
   },
   "obsidian-calctex": {
     "per-service-total": {
-      "obsidian-plugin": 10936
+      "obsidian-plugin": 10941
     },
-    "total": 10936
+    "total": 10941
   },
   "obsidian-docxer": {
     "per-service-total": {
@@ -50,9 +50,9 @@
   },
   "starlight-pdf": {
     "per-service-total": {
-      "github-release": 929
+      "github-release": 932
     },
-    "total": 929
+    "total": 932
   },
   "what": {
     "per-service-total": {
