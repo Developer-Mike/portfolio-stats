@@ -3743,10 +3743,13 @@
     },
     "2026-12-06": {
       "modrinth-mod": 11611
+    },
+    "2026-12-07": {
+      "modrinth-mod": 11624
     }
   },
   "per-service-total": {
-    "modrinth-mod": 11611
+    "modrinth-mod": 11624
   },
-  "total": 11611
+  "total": 11624
 }
