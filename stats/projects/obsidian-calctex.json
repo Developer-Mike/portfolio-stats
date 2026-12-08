@@ -3467,10 +3467,13 @@
     },
     "2026-12-07": {
       "obsidian-plugin": 10948
+    },
+    "2026-12-08": {
+      "obsidian-plugin": 10963
     }
   },
   "per-service-total": {
-    "obsidian-plugin": 10948
+    "obsidian-plugin": 10963
   },
-  "total": 10948
+  "total": 10963
 }
