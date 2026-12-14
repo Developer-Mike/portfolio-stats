@@ -4722,11 +4722,15 @@
     "2026-12-13": {
       "curseforge-mod": 164075,
       "modrinth-mod": 826179
+    },
+    "2026-12-14": {
+      "curseforge-mod": 164383,
+      "modrinth-mod": 827061
     }
   },
   "per-service-total": {
-    "curseforge-mod": 164075,
-    "modrinth-mod": 826179
+    "curseforge-mod": 164383,
+    "modrinth-mod": 827061
   },
-  "total": 990254
+  "total": 991444
 }
