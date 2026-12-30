@@ -3812,10 +3812,13 @@
     },
     "2026-12-29": {
       "modrinth-mod": 11763
+    },
+    "2026-12-30": {
+      "modrinth-mod": 11770
     }
   },
   "per-service-total": {
-    "modrinth-mod": 11763
+    "modrinth-mod": 11770
   },
-  "total": 11763
+  "total": 11770
 }
